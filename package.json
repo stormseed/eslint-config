@@ -22,6 +22,9 @@
     "eslint-plugin-vue": "^7.9.0",
     "prettier": "^2.2.1"
   },
+  "publishConfig": {
+    "@stormseed:registry": "https://git.stormseed.com/api/v4/projects/23/packages/npm/"
+  },
   "eslintConfig": {
     "extends": "./eslint.js"
   }
