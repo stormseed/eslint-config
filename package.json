@@ -4,7 +4,6 @@
   "description": "A shared ESLint configuration",
   "productName": "screenseer",
   "author": "Chris Benjamin <cbenjamin@stormseed.com>",
-  "private": true,
   "main": "eslint.js",
   "scripts": {
     "lint": "eslint --ext .js,.vue src"
