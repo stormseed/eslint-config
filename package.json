@@ -1,0 +1,29 @@
+{
+  "name": "@stormseed/eslint-config",
+  "version": "1.0.0",
+  "description": "A shared ESLint configuration",
+  "productName": "screenseer",
+  "author": "Chris Benjamin <cbenjamin@stormseed.com>",
+  "private": true,
+  "main": "eslint.js",
+  "scripts": {
+    "lint": "eslint --ext .js,.vue src"
+  },
+  "dependencies": {
+    "@babel/core": "^7.14.0",
+    "@babel/eslint-parser": "^7.13.14",
+    "@quasar/babel-preset-app": "^2.0.1",
+    "@vue/eslint-config-standard": "^6.0.0",
+    "eslint": "^7.24.0",
+    "eslint-config-prettier": "^8.2.0",
+    "eslint-loader": "^4.0.2",
+    "eslint-plugin-import": "^2.22.1",
+    "eslint-plugin-node": "^11.1.0",
+    "eslint-plugin-promise": "^5.1.0",
+    "eslint-plugin-vue": "^7.9.0",
+    "prettier": "^2.2.1"
+  },
+  "eslintConfig": {
+    "extends": "./eslint.js"
+  }
+}
