@@ -1,25 +1,20 @@
 module.exports = {
   root: true,
-
+  parser: 'vue-eslint-parser',
   parserOptions: {
-    parser: '@babel/eslint-parser',
-    sourceType: 'module',
+    ecmaVersion: 2017,
+    sourceType: 'module', // specify code in ECMAScript modules (E.g. import/export)
+    parser: '@typescript-eslint/parser',
   },
 
   env: {
     browser: true,
   },
 
-  extends: [
-    // https://github.com/vuejs/eslint-plugin-vue#priority-a-essential-error-prevention
-    // consider switching to `plugin:vue/strongly-recommended` or `plugin:vue/recommended` for stricter rules.
-    'plugin:vue/essential',
-    '@vue/standard',
-    'prettier',
-  ],
+  extends: ['plugin:vue/recommended', 'plugin:prettier/recommended', 'prettier'],
 
   // required to lint *.vue files
-  plugins: ['vue'],
+  plugins: ['json-format', 'markdown', 'import'],
 
   globals: {
     ga: true, // Google Analytics
@@ -35,6 +30,18 @@ module.exports = {
     // allow paren-less arrow functions
     'arrow-parens': 'off',
     'one-var': 'off',
+
+    'prettier/prettier': [
+      'error',
+      {
+        endOfLine: 'lf',
+        printWidth: 100,
+        semi: false,
+        singleQuote: true,
+        trailingComma: 'es5',
+        vueIndentScriptAndStyle: true,
+      },
+    ],
 
     'import/first': 'off',
     'import/named': 'error',
@@ -58,10 +65,16 @@ module.exports = {
   },
   overrides: [
     {
-      files: ['*.vue'],
-      rules: {
-        indent: 'off',
+      files: ['*.ts'],
+      parser: 'vue-eslint-parser',
+      parserOptions: {
+        parser: '@typescript-eslint/parser',
       },
+      env: { browser: true },
+      extends: [
+        'plugin:@typescript-eslint/eslint-recommended',
+        'plugin:@typescript-eslint/recommended',
+      ],
     },
   ],
 }
