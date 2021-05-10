@@ -54,7 +54,7 @@ module.exports = {
     'prefer-promise-reject-errors': 'off',
 
     'brace-style': [2, '1tbs', { allowSingleLine: true }],
-    'vue/script-indent': ['error', 2, { baseIndent: 1 }],
+    // 'vue/script-indent': ['error', 2, { baseIndent: 1 }],
     // 'template-curly-spacing': ['error', 'always'],
 
     // allow console.log during development only
